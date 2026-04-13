@@ -1,0 +1,431 @@
+{
+    "test@test.com": "123",
+    "madhvtaneja@gmail.com": {
+        "password": "@Madhav1",
+        "account_created": "legacy_account",
+        "total_simulations": 14,
+        "simulations": [
+            {
+                "timestamp": "2026-04-12 01:40:27",
+                "inputs": {
+                    "amount": 100055,
+                    "time_period": 11,
+                    "risk_level": "High",
+                    "portfolio_frequency": "High"
+                },
+                "projected_growth": 272.07,
+                "projected_loss": 20.61,
+                "estimated_profit": 272217.88
+            },
+            {
+                "timestamp": "2026-04-12 01:41:34",
+                "inputs": {
+                    "amount": 100055,
+                    "time_period": 11,
+                    "risk_level": "Low",
+                    "portfolio_frequency": "High"
+                },
+                "projected_growth": 96.62,
+                "projected_loss": 7.88,
+                "estimated_profit": 96671.76
+            },
+            {
+                "timestamp": "2026-04-12 01:41:39",
+                "inputs": {
+                    "amount": 100055,
+                    "time_period": 11,
+                    "risk_level": "Medium",
+                    "portfolio_frequency": "High"
+                },
+                "projected_growth": 279.58,
+                "projected_loss": 8.18,
+                "estimated_profit": 279737.53
+            },
+            {
+                "timestamp": "2026-04-12 01:41:51",
+                "inputs": {
+                    "amount": 100055,
+                    "time_period": 11,
+                    "risk_level": "Medium",
+                    "portfolio_frequency": "Low"
+                },
+                "projected_growth": 174.94,
+                "projected_loss": 15.43,
+                "estimated_profit": 175036.87
+            },
+            {
+                "timestamp": "2026-04-12 01:57:24",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 5,
+                    "risk_level": "Medium",
+                    "portfolio_frequency": "Neutral"
+                },
+                "projected_growth": 100.58,
+                "projected_loss": 7.85,
+                "estimated_profit": 100584.51
+            },
+            {
+                "timestamp": "2026-04-12 02:04:03",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 5,
+                    "risk_level": "Medium",
+                    "portfolio_frequency": "Neutral"
+                },
+                "projected_growth": 58.53,
+                "projected_loss": 22.83,
+                "estimated_profit": 58528.39
+            },
+            {
+                "timestamp": "2026-04-12 02:13:52",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 5,
+                    "risk_level": "Medium",
+                    "portfolio_frequency": "Neutral"
+                },
+                "projected_growth": 26.42,
+                "projected_loss": 29.92,
+                "estimated_profit": 26423.18
+            },
+            {
+                "timestamp": "2026-04-12 02:14:24",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 5,
+                    "risk_level": "Low",
+                    "portfolio_frequency": "Neutral"
+                },
+                "projected_growth": 85.26,
+                "projected_loss": 8.39,
+                "estimated_profit": 85257.62
+            },
+            {
+                "timestamp": "2026-04-12 02:14:29",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 5,
+                    "risk_level": "High",
+                    "portfolio_frequency": "Neutral"
+                },
+                "projected_growth": 93.66,
+                "projected_loss": 26.88,
+                "estimated_profit": 93657.39
+            },
+            {
+                "timestamp": "2026-04-12 02:15:19",
+                "inputs": {
+                    "amount": 100045345345,
+                    "time_period": 5,
+                    "risk_level": "High",
+                    "portfolio_frequency": "Low"
+                },
+                "projected_growth": 100.09,
+                "projected_loss": 25.6,
+                "estimated_profit": 100139875796.07
+            },
+            {
+                "timestamp": "2026-04-12 02:16:47",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 5,
+                    "risk_level": "Medium",
+                    "portfolio_frequency": "Neutral"
+                },
+                "projected_growth": 26.42,
+                "projected_loss": 29.92,
+                "estimated_profit": 26423.18
+            },
+            {
+                "timestamp": "2026-04-12 03:16:32",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 5,
+                    "risk_level": "Medium",
+                    "portfolio_frequency": "Neutral"
+                },
+                "projected_growth": 26.42,
+                "projected_loss": 29.92,
+                "estimated_profit": 26423.18
+            },
+            {
+                "timestamp": "2026-04-12 03:29:04",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 5,
+                    "risk_level": "Medium",
+                    "portfolio_frequency": "Neutral"
+                },
+                "projected_growth": 26.42,
+                "projected_loss": 29.92,
+                "estimated_profit": 26423.18
+            },
+            {
+                "timestamp": "2026-04-12 03:54:07",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 5,
+                    "risk_level": "Medium",
+                    "portfolio_frequency": "Neutral"
+                },
+                "projected_growth": 26.42,
+                "projected_loss": 29.92,
+                "estimated_profit": 26423.18
+            }
+        ]
+    },
+    "test_profile@test.com": {
+        "password": "123",
+        "account_created": "2026-04-12 00:33:18",
+        "total_simulations": 1,
+        "simulations": [
+            {
+                "timestamp": "2026-04-12 00:33:28",
+                "inputs": {},
+                "projected_growth": 42.0,
+                "projected_loss": 10.0,
+                "estimated_profit": 40000
+            }
+        ]
+    },
+    "ohfdouhd@gmail.com": {
+        "password": "Qfggnjvd8747ryhowe&",
+        "account_created": "2026-04-12 00:35:41",
+        "total_simulations": 1,
+        "simulations": [
+            {
+                "timestamp": "2026-04-12 00:36:03",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 5,
+                    "risk_level": "Medium",
+                    "portfolio_frequency": "Neutral"
+                },
+                "projected_growth": 100.58,
+                "projected_loss": 7.85,
+                "estimated_profit": 100584.51
+            }
+        ]
+    },
+    "shujindal123@gmail.com": {
+        "password": "@Hunar1",
+        "account_created": "2026-04-12 02:29:59",
+        "total_simulations": 8,
+        "simulations": [
+            {
+                "timestamp": "2026-04-12 02:30:12",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 5,
+                    "risk_level": "Medium",
+                    "portfolio_frequency": "Neutral"
+                },
+                "projected_growth": 26.42,
+                "projected_loss": 29.92,
+                "estimated_profit": 26423.18
+            },
+            {
+                "timestamp": "2026-04-12 02:31:14",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 5,
+                    "risk_level": "Medium",
+                    "portfolio_frequency": "High"
+                },
+                "projected_growth": 19.03,
+                "projected_loss": 32.77,
+                "estimated_profit": 19033.96
+            },
+            {
+                "timestamp": "2026-04-12 02:31:21",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 5,
+                    "risk_level": "High",
+                    "portfolio_frequency": "High"
+                },
+                "projected_growth": 80.99,
+                "projected_loss": 29.44,
+                "estimated_profit": 80987.31
+            },
+            {
+                "timestamp": "2026-04-12 02:35:11",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 5,
+                    "risk_level": "Medium",
+                    "portfolio_frequency": "Neutral"
+                },
+                "projected_growth": 26.42,
+                "projected_loss": 29.92,
+                "estimated_profit": 26423.18
+            },
+            {
+                "timestamp": "2026-04-12 02:42:10",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 5,
+                    "risk_level": "Medium",
+                    "portfolio_frequency": "Neutral"
+                },
+                "projected_growth": 26.42,
+                "projected_loss": 29.92,
+                "estimated_profit": 26423.18
+            },
+            {
+                "timestamp": "2026-04-12 02:43:25",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 5,
+                    "risk_level": "High",
+                    "portfolio_frequency": "Neutral"
+                },
+                "projected_growth": 93.66,
+                "projected_loss": 26.88,
+                "estimated_profit": 93657.39
+            },
+            {
+                "timestamp": "2026-04-12 02:44:08",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 5,
+                    "risk_level": "Low",
+                    "portfolio_frequency": "Neutral"
+                },
+                "projected_growth": 93.66,
+                "projected_loss": 26.88,
+                "estimated_profit": 93657.39
+            },
+            {
+                "timestamp": "2026-04-12 02:49:52",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 5,
+                    "risk_level": "Medium",
+                    "portfolio_frequency": "Neutral"
+                },
+                "projected_growth": 26.42,
+                "projected_loss": 29.92,
+                "estimated_profit": 26423.18
+            }
+        ]
+    },
+    "madhav@123": {
+        "password": "@Madhav1",
+        "account_created": "2026-04-12 11:36:46",
+        "total_simulations": 3,
+        "simulations": [
+            {
+                "timestamp": "2026-04-12 11:37:13",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 5,
+                    "risk_level": "Medium",
+                    "portfolio_frequency": "Neutral"
+                },
+                "projected_growth": 26.42,
+                "projected_loss": 29.92,
+                "estimated_profit": 26423.18
+            },
+            {
+                "timestamp": "2026-04-12 11:37:17",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 5,
+                    "risk_level": "Medium",
+                    "portfolio_frequency": "Neutral"
+                },
+                "projected_growth": 26.42,
+                "projected_loss": 29.92,
+                "estimated_profit": 26423.18
+            },
+            {
+                "timestamp": "2026-04-12 11:50:29",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 5,
+                    "risk_level": "Medium",
+                    "portfolio_frequency": "Neutral"
+                },
+                "projected_growth": 26.42,
+                "projected_loss": 29.92,
+                "estimated_profit": 26423.18
+            }
+        ]
+    },
+    "madhavtaneja92@gmail.com": {
+        "password": "@Madhav1",
+        "account_created": "2026-04-12 11:51:13",
+        "total_simulations": 4,
+        "simulations": [
+            {
+                "timestamp": "2026-04-12 11:51:24",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 5,
+                    "risk_level": "Medium",
+                    "portfolio_frequency": "Neutral"
+                },
+                "projected_growth": 26.42,
+                "projected_loss": 29.92,
+                "estimated_profit": 26423.18
+            },
+            {
+                "timestamp": "2026-04-12 12:35:27",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 5,
+                    "risk_level": "Medium",
+                    "portfolio_frequency": "Neutral"
+                },
+                "projected_growth": 26.42,
+                "projected_loss": 29.92,
+                "estimated_profit": 26423.18
+            },
+            {
+                "timestamp": "2026-04-12 12:36:34",
+                "inputs": {
+                    "amount": 100076876,
+                    "time_period": 16,
+                    "risk_level": "Medium",
+                    "portfolio_frequency": "Neutral"
+                },
+                "projected_growth": 111.76,
+                "projected_loss": 29.92,
+                "estimated_profit": 111846694.79
+            },
+            {
+                "timestamp": "2026-04-12 13:04:05",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 11,
+                    "risk_level": "Low",
+                    "portfolio_frequency": "Neutral"
+                },
+                "projected_growth": 288.25,
+                "projected_loss": 8.39,
+                "estimated_profit": 288246.34
+            }
+        ]
+    },
+    "morwalisha100911@gmail.com": {
+        "password": "Isha1234@",
+        "account_created": "2026-04-13 12:32:01",
+        "total_simulations": 1,
+        "simulations": [
+            {
+                "timestamp": "2026-04-13 12:32:48",
+                "inputs": {
+                    "amount": 100000,
+                    "time_period": 5,
+                    "risk_level": "High",
+                    "portfolio_frequency": "Neutral"
+                },
+                "projected_growth": 93.66,
+                "projected_loss": 26.88,
+                "estimated_profit": 93657.39
+            }
+        ]
+    }
+}
